@@ -1,0 +1,3 @@
+# SafetyNet
+/data/system/gms_certified_props\.json    u:object_r:attestation_hooks_data_file:s0
+/data/system/gms_keybox\.xml              u:object_r:attestation_hooks_data_file:s0
