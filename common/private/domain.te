@@ -1,0 +1,2 @@
+# SafetyNet
+allow domain attestation_hooks_data_file:file r_file_perms;
