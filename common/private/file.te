@@ -1,0 +1,3 @@
+# /data/system/gms_certified_props.json
+# /data/system/gms_keybox.xml
+type attestation_hooks_data_file, file_type, data_file_type;
